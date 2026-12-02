@@ -1,0 +1,9 @@
+All JPG files other than tefal-air-fryer.jpg are locally bundled photographs from
+Unsplash and are used under the Unsplash License:
+https://unsplash.com/license
+
+tefal-air-fryer.jpg is a resized copy of "Airfryer.jpg" by Djsgmnd:
+https://commons.wikimedia.org/wiki/File:Airfryer.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+The resized local image is distributed under the same license.

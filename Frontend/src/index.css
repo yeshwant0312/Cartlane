@@ -1,0 +1,36 @@
+:root {
+  font-family: "Inter", sans-serif;
+  color: #17243a;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --cartlane-blue: #174ea6;
+  --cartlane-yellow: #ffc928;
+  --cartlane-bg: #f5f7fb;
+  --cartlane-text: #17243a;
+  --cartlane-muted: #687386;
+  --cartlane-border: #dfe5ef;
+  --cartlane-light-blue: #e7f0ff;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  min-width: 320px;
+  min-height: 100%;
+  background: #f5f7fb;
+}
+
+body {
+  margin: 0;
+  color: #17243a;
+  font-family: "Inter", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  color: #17243a;
+}
+
+button, input, select, textarea { font: inherit; }
+a { color: inherit; }
